@@ -2,7 +2,7 @@
 
 Create data using default shallow-water model:
 
-* Compile sheusp_impl_CreateData_1M10_res05.f90
+* Compile sheusp_impl_CreateData_1M10_res05.f90 (for infos on how to compile the code,  see "Convergence Results for the Linear Solvers":https://github.com/JanAckmann/MLPrecon/wiki/Convergence-Results-for-linear-Solvers)
 * Create required directories
 * Run simulation
 
@@ -25,11 +25,11 @@ or
 ML_Precon_reduced_training.py
 for the reduced L0N0, 5x5 preconditioner
 
-Default is epochs=50;
+Default is epochs=50; value can be changed to 250 in the script if needed
 
 4. Import weights into shallow water model
 
 Use:
 Process_NeuralNetwork_weights_into_Fortran.py
-to convert the weights from .h5 files to the .txt files that can be read into the shallow water models that use the machien-learned preconditioners.
+to convert the weights from .h5 files to the .txt files that can be read into the shallow water models that use the machine-learned preconditioners, see "Convergence Results for the Linear Solvers":https://github.com/JanAckmann/MLPrecon/wiki/Convergence-Results-for-linear-Solvers
 
