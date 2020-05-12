@@ -26,3 +26,8 @@ plot_residual_Convergence_MaxMinMedian.py
 
 Directory names and simulation periods are specified in the script header.
 script was run with python3.6
+
+***
+
+
+Documentary on how to create the used weights of the L0N0, 5x5 preconditioners from scratch, see "Training the machine learned Preconditioners":https://github.com/JanAckmann/MLPrecon/wiki/Training-the-machine-learned-Preconditioners
