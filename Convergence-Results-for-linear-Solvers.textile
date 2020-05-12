@@ -1,5 +1,3 @@
-Convergence of linear Solvers
-
 
 1.  Compiling
 Compile module "sheusp_functions.f90":
