@@ -1,7 +1,6 @@
-Welcome to the MLPrecon wiki!
+This source code is part of the publication "Machine-Learned Preconditioners for Linear Solvers in Geophysical Fluid Flows":https://arxiv.org/abs/2010.02866v1
 
-This wiki consists of two pages,
+This wiki is divided into two parts:
+* "Convergence-Results-for-linear-Solvers":https://github.com/JanAckmann/MLPrecon/wiki/Convergence-Results-for-linear-Solvers explains how to recreate the linear solver convergence results
 
-* the "first page":https://github.com/JanAckmann/MLPrecon/wiki/Convergence-Results-for-linear-Solvers explains how to recreate the linear solver convergence results
-
-*  the "second page":https://github.com/JanAckmann/MLPrecon/wiki/Training-the-machine-learned-Preconditioners is about the creation of the different machine-learned preconditioners.
+* "Training-the-machine-learned-Preconditioners":https://github.com/JanAckmann/MLPrecon/wiki/Training-the-machine-learned-Preconditioners is about the learning of the different machine-learned preconditioners.
