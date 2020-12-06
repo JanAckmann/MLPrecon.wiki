@@ -4,7 +4,7 @@ Create data using default shallow-water model:
 
 * Compile sheusp_impl_CreateData_1M10_res05.f90 (for infos on how to compile the code,  see "Convergence Results for the Linear Solvers":https://github.com/JanAckmann/MLPrecon/wiki/Convergence-Results-for-linear-Solvers)
 * Create required directories
-* Run simulation
+* Run sheusp_impl_CreateData_1M10_res05.exe
 
 2. Create training and validation sets
 
